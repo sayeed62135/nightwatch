@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NIGHTWATCH — বাংলাদেশে প্রথম AI ও কেন্দ্রীয় কমান্ড সেন্টারের মাধ্যমে লাইভ সিসিটিভি রিমোট মনিটরিং ও তাত্ক্ষণিক রেসপন্স সেবা।">
+  <title>NIGHTWATCH — Live CCTV Monitoring & Emergency Response</title>
+  <link rel="icon" type="image/jpeg" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- High-End Agency Preloader -->
+<div id="preloader" class="preloader">
+  <div class="preloader-inner">
+    <div class="preloader-mark">
+      <img src="logo.png" alt="NIGHTWATCH" class="preloader-img">
+    </div>
+    <div class="preloader-track">
+      <div class="preloader-fill" id="preloaderFill"></div>
+    </div>
+    <div class="preloader-meta">
+      <span class="preloader-label" id="preloaderLabel">CONNECTING TO COMMAND SOC</span>
+      <span class="preloader-counter" id="preloaderCounter">0%</span>
+    </div>
+  </div>
+</div>
+
+<!-- Subtle Top Utility Bar -->
+<div class="top-utility">
+  <div class="container top-utility-flex">
+    <div class="utility-left">
+      <span class="status-indicator"></span>
+      <span class="utility-text">সেন্ট্রাল কমান্ড সেন্টার: <strong>২৪/৭ সক্রিয়</strong></span>
+      <span class="utility-sep">•</span>
+      <span class="utility-tag">গড় রেসপন্স টাইম < ৩৫ সেকেন্ড</span>
+    </div>
+    <div class="utility-right">
+      <a href="tel:+8801894822822" class="utility-link">হটলাইন: +৮৮০ ১৮৯৪-৮২২৮২২</a>
+      <a href="https://wa.me/8801894822822?text=Hello%20NightWatch%20Security" target="_blank" class="utility-wa">WhatsApp সহায়তা</a>
+    </div>
+  </div>
+</div>
+
+<!-- Header / Navigation -->
+<header class="header" id="header">
+  <div class="container nav-wrapper">
+    <a class="brand" href="#top" aria-label="NightWatch Home">
+      <img src="logo.png" alt="NIGHTWATCH Icon" class="brand-emblem">
+      <div class="brand-info">
+        <span class="brand-title">NIGHTWATCH</span>
+        <span class="brand-sub">LIVE SURVEILLANCE SOC</span>
+      </div>
+    </a>
+    
+    <button class="menu-toggle" id="menuToggle" aria-label="মেনু খুলুন">
+      <span></span>
+      <span></span>
+    </button>
+    
+    <nav class="nav-menu" id="navMenu">
+      <a href="#about" class="nav-item">কেন NightWatch</a>
+      <a href="#how" class="nav-item">রেসপন্স প্রটোকল</a>
+      <a href="#comparison" class="nav-item">পার্থক্য</a>
+      <a href="#privacy" class="nav-item">গোপনীয়তা</a>
+      <a href="#pricing" class="nav-item">প্যাকেজ</a>
+      <a href="#cases" class="nav-item">অভিজ্ঞতা</a>
+      <a href="#incidents" class="nav-item">লাইভ ফুটেজ</a>
+      <a href="#faq" class="nav-item">FAQ</a>
+      <a href="#audit" class="nav-btn">ফ্রি সাইট অডিট</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<!-- Hero Section -->
+<section class="hero-section" id="about">
+  <div class="container hero-layout">
+    <div class="hero-text-col">
+      <div class="section-tag">
+        <span class="tag-dot"></span>
+        <span>স্মার্ট এআই ও কমান্ড সেন্টার • ২৪/৭ লাইভ পাহারা</span>
+      </div>
+      
+      <h1 class="hero-headline">
+        লাখ টাকার ক্যামেরা দিয়ে শুধু চুরির দৃশ্য দেখবেন?<br>
+        <span class="text-gradient">নাকি চোর ঢোকার মুহূর্তেই রুখে দেবেন!</span>
+      </h1>
+      
+      <p class="hero-lead">
+        চুরি হয়ে যাওয়ার পর সকালে ফুটেজ দেখে আফসোস নয়। NightWatch আপনার সাধারণ সিসিটিভি ক্যামেরায় যুক্ত করে কৃত্রিম বুদ্ধিমত্তা (AI) ও সেন্ট্রাল কমান্ড সেন্টারের লাইভ পাহারা—চোর পা রাখামাত্রই লাইভ মাইকিং ও পুলিশের মাধ্যমে চুরি রুখে দেয়।
+      </p>
+      
+      <div class="hero-cta-group">
+        <a class="cta-btn primary-btn" href="#audit">
+          <span>৭ দিনের ফ্রি ট্রায়াল নিন</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a class="cta-btn ghost-btn" href="#how">
+          <span>কীভাবে কাজ করে</span>
+        </a>
+      </div>
+      
+      <div class="hero-guarantees">
+        <div class="guarantee-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+          <span><strong>< ৩৫ সেকেন্ড</strong> অ্যালার্ট সময়</span>
+        </div>
+        <div class="guarantee-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+          <span><strong>১০০% গোপনীয়তা</strong> ও NDA চুক্তিবদ্ধ</span>
+        </div>
+        <div class="guarantee-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+          <span><strong>০ টাকা</strong> অতিরিক্ত ক্যামেরা খরচ</span>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Hero Interactive Console View -->
+    <div class="hero-console-col">
+      <div class="console-card">
+        <!-- Topbar: Clean light theme with live pulse -->
+        <div class="console-topbar">
+          <div class="console-id">
+            <span class="console-beacon"></span>
+            <span>লাইভ নজরদারি • ঢাকা সেন্ট্রাল SOC</span>
+          </div>
+          <div class="console-clock" id="liveClock">02:47:18 AM BST</div>
+        </div>
+        
+        <!-- Segmented camera selector -->
+        <div class="console-channel-pills">
+          <button class="channel-pill active" data-channel="01">প্রধান গেট</button>
+          <button class="channel-pill" data-channel="02">গুদাম ফ্লোর</button>
+          <button class="channel-pill" data-channel="03">ক্যাশ ভল্ট</button>
+        </div>
+        
+        <!-- Camera Viewport: Sleek, clean night-vision -->
+        <div class="console-viewport">
+          <img src="cctv_wall.jpg" alt="Live CCTV Feed" class="viewport-feed-img" id="viewportFeedImg">
+          <div class="viewport-scan"></div>
+          <div class="viewport-grid"></div>
+          <div class="viewport-badge-rec">● লাইভ ৪K</div>
+          
+          <div class="ai-reticle" id="aiReticle">
+            <span class="ai-reticle-label">AI শনাক্তকরণ: মানুষ ৯৮.৪%</span>
+          </div>
+        </div>
+        
+        <!-- Bottom reassurance strip -->
+        <div class="console-event-log">
+          <div class="log-item">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <span>১০০% এনক্রিপ্টেড ভিডিও স্ট্রিম</span>
+          </div>
+          <span class="log-sep">•</span>
+          <div class="log-item">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            <span id="logContent">তাত্ক্ষণিক অডিও ওয়ার্নিং প্রস্তুত</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Stats / Credibility Row -->
+<section class="stats-band">
+  <div class="container stats-flex">
+    <div class="stat-block">
+      <span class="stat-num">&lt; ৩৫<small>সেকেন্ড</small></span>
+      <span class="stat-text">গড় রেসপন্স ও অ্যালার্ট টাইম</span>
+    </div>
+    <div class="stat-sep"></div>
+    <div class="stat-block">
+      <span class="stat-num">১০০<small>%</small></span>
+      <span class="stat-text">স্ক্রিন অডিটেড ও এনডিএ পলিসি</span>
+    </div>
+    <div class="stat-sep"></div>
+    <div class="stat-block">
+      <span class="stat-num">০<small>টাকা</small></span>
+      <span class="stat-text">জিরো নতুন হার্ডওয়্যার ইনভেস্টমেন্ট</span>
+    </div>
+    <div class="stat-sep"></div>
+    <div class="stat-block">
+      <span class="stat-num">৯৯.৯<small>%</small></span>
+      <span class="stat-text">সার্ভার ও রিডান্ড্যান্ট আপটাইম</span>
+    </div>
+  </div>
+</section>
+
+<!-- The Clear Contrast / Comparison Section -->
+<section class="content-section" id="comparison">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-kicker">THE SECURITY PARADOX</span>
+      <h2>প্রচলিত পাহারায় কেন ফাঁক থেকে যায়?<br><span>আমরা যেভাবে সমাধান করি</span></h2>
+      <p>চুরি ঠেকানোর ক্ষমতা না থাকলে লাখ টাকার সিকিউরিটি ক্যামেরাও কেবল অপচয়। দেখুন প্রচলিত পদ্ধতির সাথে আমাদের পার্থক্য।</p>
+    </div>
+    
+    <div class="comparison-grid">
+      <!-- Old Approach: CCTV -->
+      <div class="comparison-card card-dim">
+        <div class="card-status-pill status-red">প্রচলিত সিসিটিভি</div>
+        <h3>শুধুমাত্র রেকর্ড করে</h3>
+        <p class="comparison-summary">চুরি শেষ হওয়ার পর সকালে ফুটেজ দেখে আফসোস ছাড়া কিছুই করার থাকে না। চোর DVR খুলে নিয়ে গেলে প্রমাণও হারিয়ে যায়।</p>
+        <ul class="comparison-points">
+          <li>✖ অপরাধের মুহূর্তে কোনো লাইভ অ্যাকশন নেই</li>
+          <li>✖ রাতে কেউ স্ক্রিনের দিকে তাকিয়ে থাকে না</li>
+          <li>✖ হার্ডডিস্ক নষ্ট বা চুরি হওয়ার ঝুঁকি</li>
+        </ul>
+      </div>
+      
+      <!-- Old Approach: Guard -->
+      <div class="comparison-card card-dim">
+        <div class="card-status-pill status-amber">রাতের সাধারণ দারোয়ান</div>
+        <h3>শারীরিক সীমাবদ্ধতা</h3>
+        <p class="comparison-summary">গভীর রাতে ঘুমিয়ে পড়া, একাধিক গেট একসাথে দেখতে না পারা কিংবা ডাকাত দল দেখলে ভয় পেয়ে লুকিয়ে বা জিম্মি হওয়ার ঝুঁকি থাকে।</p>
+        <ul class="comparison-points">
+          <li>✖ মাঝরাতে ঘুম ও ক্লান্তির উচ্চ ঝুঁকি</li>
+          <li>✖ ভয় দেখিয়ে বেঁধে রাখার বা জিম্মি করার সুযোগ</li>
+          <li>✖ মাসিক ১৫,০০০–২৫,০০০ টাকার উচ্চ খরচ</li>
+        </ul>
+      </div>
+      
+      <!-- NightWatch Solution -->
+      <div class="comparison-card card-highlight">
+        <div class="card-status-pill status-green">NIGHTWATCH সলিউশন</div>
+        <h3>সক্রিয় প্রতিরোধ ও তাৎক্ষণিক রেসপন্স</h3>
+        <p class="comparison-summary">অপরাধ ঘটার আগেই দূর থেকে লাইভ হস্তক্ষেপ। অফসাইট সেন্ট্রাল কমান্ড সেন্টার থাকায় অপারেটরকে ক্ষতি করা বা প্রমাণ নষ্ট করা সম্পূর্ণ অসম্ভব।</p>
+        <ul class="comparison-points">
+          <li>✔ এআই ট্রিপওয়্যার অ্যালার্ট ও সেকেন্ডে ভেরিফিকেশন</li>
+          <li>✔ সাইটে লাইভ অডিও মাইকিং ও সাইরেন দিয়ে চোর বিতাড়ন</li>
+          <li>✔ মালিক ও জরুরি পুলিশ প্রশাসনকে অবিলম্বে সতর্কীকরণ</li>
+          <li>✔ দারোয়ানের চেয়ে ৫০% সাশ্রয়ী ও শতভাগ নিরাপদ</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4-Step Incident Protocol (SOP) -->
+<section class="content-section section-elevated" id="how">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-kicker">PRECISION WORKFLOW</span>
+      <h2>বিপদ ঘটলে কীভাবে মুহূর্তের মধ্যে<br><span>আমরা তা রুখে দিই?</span></h2>
+      <p>আমরা অনুমানের ওপর কাজ করি না। সেকেন্ড-বাই-সেকেন্ড নির্ধারিত স্ট্যান্ডার্ড অপারেটিং প্রসিডিউর (SOP) অনুযায়ী প্রতিটি অনুপ্রবেশ প্রতিহত করা হয়।</p>
+    </div>
+    
+    <div class="steps-flow">
+      <div class="step-card">
+        <div class="step-time">০-১০ সেকেন্ড</div>
+        <div class="step-num">০১</div>
+        <h3>AI মোশন ডিটেকশন</h3>
+        <p>ক্যাম্পাসে বা সীমানা প্রাচীরে কোনো ব্যক্তি পা রাখলেই স্মার্ট সেন্সর সেন্ট্রাল কমান্ডে তাৎক্ষণিক ফ্ল্যাশ অ্যালার্ট পাঠায়।</p>
+      </div>
+      
+      <div class="step-card">
+        <div class="step-time">১০-২৫ সেকেন্ড</div>
+        <div class="step-num">০২</div>
+        <h3>অপারেটর ভেরিফিকেশন</h3>
+        <p>বিড়াল বা পাতার নড়াচড়া ফিল্টার করে দক্ষ সিকিউরিটি অপারেটর নিশ্চিত হন এটি বাস্তব অনুপ্রবেশ কি না (জিরো ফলস অ্যালার্ম)।</p>
+      </div>
+      
+      <div class="step-card step-accent">
+        <div class="step-time step-time-highlight">২৫-৪০ সেকেন্ড</div>
+        <div class="step-num">০৩</div>
+        <h3>টু-ওয়ে অডিও ওয়ার্নিং ও সাইরেন</h3>
+        <p>স্পিকারের মাধ্যমে অপারেটর দূর থেকেই কড়া সতর্কবার্তা দেন—<em>"সাবধান! আপনি সিসিটিভির নজরে আছেন, পুলিশকে খবর দেওয়া হয়েছে!"</em> অধিকাংশ ক্ষেত্রে চোর তখনই পালিয়ে যায়।</p>
+      </div>
+      
+      <div class="step-card">
+        <div class="step-time">৪০-৫৫ সেকেন্ড</div>
+        <div class="step-num">০৪</div>
+        <h3>মালিক ও পুলিশ এসকেলেশন</h3>
+        <p>মালিককে ফোনে অবিলম্বে জানানো হয়, হোয়াটসঅ্যাপে ফুটেজ পাঠানো হয় এবং চুক্তি অনুযায়ী নিকটস্থ থানা/৯৯৯-এ দ্রুত খবর পৌঁছে দেওয়া হয়।</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Privacy & Security Vault -->
+<section class="content-section" id="privacy">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-kicker">ABSOLUTE CONFIDENTIALITY</span>
+      <h2>আপনার সম্পূর্ণ গোপনীয়তা রক্ষা<br><span>আমাদের প্রযুক্তিগত অঙ্গীকার</span></h2>
+      <p>সিসিটিভি অ্যাক্সেস একটি চরম সংবেদনশীল বিষয়। মানুষের মুখের কথায় নয়, আমরা আন্তর্জাতিক মানের প্রযুক্তিগত নিরাপত্তা ও আইনি সুরক্ষা নিশ্চিত করি।</p>
+    </div>
+    
+    <div class="privacy-pillars">
+      <div class="pillar-box">
+        <div class="pillar-id">০১</div>
+        <h3>ভূমিকা-ভিত্তিক রেস্ট্রিক্টেড অ্যাক্সেস</h3>
+        <p>অপারেটররা শুধুমাত্র আউটডোর বা কমন এরিয়া (গেট, বাউন্ডারি, গুদাম, ক্যাশ কাউন্টার) দেখতে পারেন। ব্যক্তিগত বেডরুম বা ইনডোর কোনো ক্যামেরার এক্সেস নেওয়া হয় না।</p>
+      </div>
+      
+      <div class="pillar-box">
+        <div class="pillar-id">০২</div>
+        <h3>নো-এক্সপোর্ট ও ডাউনলোড প্রতিরোধ</h3>
+        <p>কমান্ড সেন্টারের কম্পিউটারে পেনড্রাইভ, স্ক্রিনশট বা ভিডিও ডাউনলোড প্রযুক্তিগতভাবে সম্পূর্ণ ব্লক করা। ফুটেজ বাইরে যাওয়া অসম্ভব।</p>
+      </div>
+      
+      <div class="pillar-box">
+        <div class="pillar-id">০৩</div>
+        <h3>২৪/৭ অপারেটর স্ক্রিন অডিট</h3>
+        <p>অপারেটর কখন কোন ক্যামেরা দেখছেন তা সেন্ট্রাল ম্যানেজমেন্ট থেকে সার্বক্ষণিক স্বয়ংক্রিয়ভাবে ভিডিও রেকর্ড ও অডিট করা হয়।</p>
+      </div>
+      
+      <div class="pillar-box">
+        <div class="pillar-id">০৪</div>
+        <h3>পুলিশ ভেরিফিকেশন ও NDA চুক্তি</h3>
+        <p>আমাদের প্রতিটি কর্মী পুলিশ ভেরিফাইড এবং কঠোর নন-ডিসক্লোজার চুক্তিবদ্ধ (NDA)। আইনভঙ্গের ক্ষেত্রে রয়েছে কঠোর ফৌজদারি বিধান।</p>
+      </div>
+    </div>
+    
+    <div class="hardware-strip">
+      <div class="hw-left">
+        <strong>সার্বজনীন সামঞ্জস্যতা:</strong> আপনার বর্তমান ক্যামেরাতেই চলবে
+      </div>
+      <div class="hw-brands">
+        <span>Hikvision</span>
+        <span>Dahua</span>
+        <span>Uniview</span>
+        <span>CP Plus</span>
+        <span>TVT</span>
+        <span>Tiandy</span>
+        <span>Jovision</span>
+        <span>All RTSP/ONVIF DVR/NVR</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Pricing & Estimator -->
+<section class="content-section section-elevated" id="pricing">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-kicker">CLEAR PRICING</span>
+      <h2>স্বচ্ছ প্যাকেজ ও বাজেট এস্টিমেটর</h2>
+      <p>আপনার প্রয়োজন অনুযায়ী ক্যামেরা ও সময় নির্বাচন করে সরাসরি আনুমানিক খরচ দেখুন। কোনো গোপন ফি নেই।</p>
+    </div>
+    
+    <!-- Clean Interactive Calculator -->
+    <div class="calculator-panel">
+      <div class="calc-config">
+        <div class="calc-field">
+          <div class="field-label-row">
+            <label for="calcCamRange">ক্যামেরা সংখ্যা:</label>
+            <span class="range-val" id="calcCamVal">৮ টি ক্যামেরা</span>
+          </div>
+          <input type="range" id="calcCamRange" min="2" max="32" value="8" step="1" class="clean-range">
+          <div class="range-labels">
+            <span>২ ক্যাম</span>
+            <span>৮ ক্যাম</span>
+            <span>১৬ ক্যাম</span>
+            <span>২৪ ক্যাম</span>
+            <span>৩২+ ক্যাম</span>
+          </div>
+        </div>
+        
+        <div class="calc-field">
+          <label class="field-static-label">মনিটরিংয়ের সময়সূচি:</label>
+          <div class="toggle-pills">
+            <label class="toggle-pill">
+              <input type="radio" name="calcDuration" value="8" checked>
+              <span>রাত ৮ ঘণ্টা (১০ PM - ৬ AM)</span>
+            </label>
+            <label class="toggle-pill">
+              <input type="radio" name="calcDuration" value="12">
+              <span>রাত ১২ ঘণ্টা (৭ PM - ৭ AM)</span>
+            </label>
+            <label class="toggle-pill">
+              <input type="radio" name="calcDuration" value="24">
+              <span>সার্বক্ষণিক ২৪/৭ কভারেজ</span>
+            </label>
+          </div>
+        </div>
+      </div>
+      
+      <div class="calc-display">
+        <div class="disp-header">প্রস্তাবিত প্যাকেজ</div>
+        <div class="disp-title" id="calcPlanTitle">Night Basic Plan</div>
+        <div class="disp-rate">
+          <span class="disp-taka">৳</span>
+          <span class="disp-figure" id="calcPrice">৪,৯৯৯</span>
+          <span class="disp-unit">/ মাস থেকে</span>
+        </div>
+        <div class="disp-bullets" id="calcBullet">✓ ৮টি ক্যামেরা পর্যন্ত দক্ষ অপারেটরের নজরদারি ও ফোন অ্যালার্ট</div>
+        <a href="#audit" class="cta-btn primary-btn full-btn" id="calcCtaBtn">এই প্যাকেজে ফ্রি ট্রায়াল নিন →</a>
+      </div>
+    </div>
+    
+    <!-- Standard Package Cards -->
+    <div class="packages-trio">
+      <div class="pack-card">
+        <span class="pack-badge">বাসা ও ছোট দোকান</span>
+        <h3>নাইট বেসিক</h3>
+        <div class="pack-price">৳৪,৯৯৯ <small>/ মাস</small></div>
+        <ul class="pack-features">
+          <li>✓ ১ থেকে ৮টি ক্যামেরা কভারেজ</li>
+          <li>✓ রাত ১০টা থেকে সকাল ৬টা</li>
+          <li>✓ হিউম্যান অপারেটর লাইভ ভেরিফিকেশন</li>
+          <li>✓ তাৎক্ষণিক ফোন কল ও এসএমএস অ্যালার্ট</li>
+          <li>✓ বিদ্যমান ক্যামেরায় কানেকশন</li>
+        </ul>
+        <a href="#audit" class="cta-btn ghost-btn full-btn">শুরু করুন</a>
+      </div>
+      
+      <div class="pack-card pack-featured">
+        <div class="popular-tag">সর্বাধিক জনপ্রিয়</div>
+        <span class="pack-badge text-emerald">শোরুম, গুদাম ও অফিস</span>
+        <h3>বিজনেস প্লাস</h3>
+        <div class="pack-price">৳৮,৯৯৯ <small>/ মাস</small></div>
+        <ul class="pack-features">
+          <li>✓ ৯ থেকে ১৬টি ক্যামেরা সম্পূর্ণ কভারেজ</li>
+          <li>✓ রাত ১০টা থেকে সকাল ৬টা (সম্প্রসারণযোগ্য)</li>
+          <li>✓ AI ট্রিপওয়্যার ও লাইন ক্রসিং ফিল্টারিং</li>
+          <li>✓ টু-ওয়ে অডিও ওয়ার্নিং ও সাইরেন প্রটোকল</li>
+          <li>✓ সরাসরি মালিক ও পুলিশ অ্যালার্ট</li>
+          <li>✓ সাপ্তাহিক অডিট ও ইনসিডেন্ট রিপোর্ট</li>
+        </ul>
+        <a href="#audit" class="cta-btn primary-btn full-btn">ফ্রি ট্রায়াল শুরু করুন</a>
+      </div>
+      
+      <div class="pack-card">
+        <span class="pack-badge">ফ্যাক্টরি ও মাল্টি-লোকেশন</span>
+        <h3>কমান্ড এন্টারপ্রাইজ</h3>
+        <div class="pack-price">কাস্টম কোটেশন</div>
+        <ul class="pack-features">
+          <li>✓ আনলিমিটেড ক্যামেরা ও মাল্টিপল শাখা</li>
+          <li>✓ দিন-রাত সার্বক্ষণিক ২৪/৭ মনিটরিং</li>
+          <li>✓ ডেডিকেটেড সিকিউরিটি সুপারভাইজর</li>
+          <li>✓ প্রতিষ্ঠানের নিজস্ব কাস্টম এসওপি</li>
+          <li>✓ স্মোক, ফায়ার ও ট্যাম্পারিং সেন্সর ইন্টিগ্রেশন</li>
+        </ul>
+        <a href="#audit" class="cta-btn ghost-btn full-btn">কোটেশন নিন</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Case Studies / Authentic Social Proof -->
+<section class="content-section" id="cases">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-kicker">PROVEN FIELD RECORD</span>
+      <h2>বাস্তব অভিজ্ঞতা: যখন বিপদ ঘটার মুখে ছিল</h2>
+      <p>আমাদের গ্রাহকদের অভিজ্ঞতা প্রমাণ করে কীভাবে দূরবর্তী সতর্ক নজরদারি কয়েক কোটি টাকার ক্ষতি রোধ করেছে।</p>
+    </div>
+    
+    <div class="stories-grid">
+      <div class="story-item">
+        <div class="story-incident">টঙ্গী গুদাম • রাত ০৩:১২</div>
+        <p class="story-quote">"মাঝরাতে পেছনের ভেন্টিলেটর ভেঙে দুইজন ব্যক্তি ভেতরে ঢোকার চেষ্টা করছিল। নাইটওয়াচ অপারেটর তা দেখামাত্রই সাইরেন বাজিয়ে মাইকে ধমক দেন। চোরেরা তৎক্ষণাৎ পালিয়ে যায়। সাথে সাথে অপারেটর আমাকে ফোন দেন। লাখ লাখ টাকার মালামাল বেঁচে গেছে।"</p>
+        <div class="story-person">
+          <strong>মোহাম্মদ রফিকুল ইসলাম</strong>
+          <span>ব্যবস্থাপনা পরিচালক, আর.আই লজিস্টিকস</span>
+        </div>
+      </div>
+      
+      <div class="story-item">
+        <div class="story-incident">ধানমন্ডি জুয়েলার্স • রাত ০২:৪৫</div>
+        <p class="story-quote">"দোকানে কোটি টাকার স্বর্ণালঙ্কার থাকে। একজন রাতের দারোয়ানের ভরসায় থাকা অসম্ভব ছিল। নাইটওয়াচ নেওয়ার পর থেকে আমরা বাড়িতে নিশ্চিন্তে ঘুমাই। তারা ক্যামেরা থেকে দূরবর্তী কমান্ড সেন্টারে বসে পাহারায় থাকে, তাই তাদের জিম্মি করার কোনো উপায় নেই।"</p>
+        <div class="story-person">
+          <strong>আলহাজ্ব খলিলুর রহমান</strong>
+          <span>স্বত্বাধিকারী, আল-মদিনা জুয়েলার্স</span>
+        </div>
+      </div>
+      
+      <div class="story-item">
+        <div class="story-incident">উত্তরা আবাসিক ভিলা • রাত ০১:৫২</div>
+        <p class="story-quote">"পরিবার নিয়ে ছুটির দিনে গ্রামের বাড়ি গেলে বাসার নিরাপত্তা নিয়ে দুঃশ্চিন্তায় থাকতাম। নাইটওয়াচের কারণে বাড়ির সীমানা প্রাচীর সার্বক্ষণিক ওদের নজরে ছিল। একবার প্রাচীর টপকানোর চেষ্টা করা লোকটিকে সাথে সাথে মাইকে সতর্ক করায় সে পালায়।"</p>
+        <div class="story-person">
+          <strong>ব্যারিস্টার সাজ্জাদ হোসেন</strong>
+          <span>সেক্টর ৭, উত্তরা, ঢাকা</span>
+        </div>
+      </div>
+    </div>
+</section>
+
+<!-- CCTV Live Incident Interventions Gallery -->
+<section class="content-section section-elevated" id="incidents">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-kicker">REAL SURVEILLANCE INTERVENTIONS</span>
+      <h2>বাস্তব সিসিটিভি ফুটেজ দৃশ্য:<br><span>যেভাবে অপরাধ ও দুর্ঘটনা মুহূর্তে রুখে দেওয়া হয়</span></h2>
+      <p>চুরি, ডাকাতি কিংবা গভীর রাতে অগ্নিকাণ্ডের প্রাথমিক ঝুঁকি শনাক্ত হওয়ামাত্র কীভাবে আমাদের সেন্ট্রাল সিকিউরিটি সিস্টেম অ্যাকশন নেয়—নিচে তার বাস্তব চিত্র তুলে ধরা হলো।</p>
+    </div>
+    
+    <div class="footage-grid">
+      <!-- Incident 1: Residential Theft Caught -->
+      <div class="footage-card">
+        <div class="footage-media">
+          <img src="cctv_theft.jpg" alt="বাসায় চুরির চেষ্টা শনাক্ত" class="footage-img">
+        </div>
+        <div class="footage-body">
+          <div class="footage-meta">
+            <span class="meta-pill">বাসভবন ও ডুপ্লেক্স</span>
+            <span class="meta-speed">⚡ ২৩ সেকেন্ডে রেসপন্স</span>
+          </div>
+          <h3>বাসায় মধ্যরাতে চুরির চেষ্টা ভণ্ডুল</h3>
+          <p>দরজা খুলে মুখোশধারী চোর পা রাখামাত্রই এআই বাউন্ডিং বক্স ট্র্যাকিং সক্রিয় হয়। কমান্ড সেন্টার থেকে তাৎক্ষণিক সাইরেন ও লাইভ অডিও সতর্কবার্তা দিতেই চোর পালিয়ে যায়।</p>
+        </div>
+      </div>
+
+      <!-- Incident 2: Warehouse Fire Hazard -->
+      <div class="footage-card">
+        <div class="footage-media">
+          <img src="cctv_fire.jpg" alt="গুদামে আগুন শনাক্ত" class="footage-img">
+        </div>
+        <div class="footage-body">
+          <div class="footage-meta">
+            <span class="meta-pill">গুদাম ও ওয়্যারহাউস</span>
+            <span class="meta-speed">⚡ ১৮ সেকেন্ডে ফায়ার অ্যালার্ট</span>
+          </div>
+          <h3>গুদামে বৈদ্যুতিক শর্ট সার্কিট ও ধোঁয়া শনাক্ত</h3>
+          <p>মধ্যরাতে ইলেকট্রিক্যাল প্যানেল থেকে ধোঁয়া ও আগুনের প্রাথমিক শিখা দেখা যাওয়ামাত্র থার্মাল ডিটেকশন অ্যালার্ট বেজে ওঠে। মুহূর্তেই মালিক ও অন-সাইট টিমকে সতর্ক করে বড় অগ্নিকাণ্ড রোধ করা হয়।</p>
+        </div>
+      </div>
+
+      <!-- Incident 3: Perimeter Climbing Intrusion -->
+      <div class="footage-card">
+        <div class="footage-media">
+          <img src="cctv_wall.jpg" alt="দেওয়াল টপকানো প্রতিরোধ" class="footage-img">
+        </div>
+        <div class="footage-body">
+          <div class="footage-meta">
+            <span class="meta-pill">ফ্যাক্টরি ও বাউন্ডারি ওয়াল</span>
+            <span class="meta-speed">⚡ ১৫ সেকেন্ডে লাইভ মাইকিং</span>
+          </div>
+          <h3>সীমানা প্রাচীর টপকানোর মুহূর্তে অ্যালার্ম</h3>
+          <p>কাঁটাতারের প্রাচীর স্পর্শ করামাত্র ভার্চুয়াল ট্রিপওয়্যার লাইন ক্রসিং অ্যালার্ট সক্রিয় হয়। অপারেটরের কড়া অডিও সতর্কবার্তা শুনে অনুপ্রবেশকারী পেছনের দিকে লাফিয়ে পালিয়ে যায়।</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Frequently Asked Questions -->
+<section class="content-section" id="faq">
+  <div class="container narrow">
+    <div class="section-header">
+      <span class="section-kicker">TRANSPARENT ANSWERS</span>
+      <h2>সাধারণ জিজ্ঞাসা ও খোলামেলা উত্তর</h2>
+    </div>
+    
+    <div class="clean-faq-list">
+      <div class="clean-faq-item">
+        <button class="faq-btn">
+          <span>১. আমাদের এলাকায় বিদ্যুৎ বা ব্রডব্যান্ড ইন্টারনেট চলে গেলে কী হবে?</span>
+          <span class="faq-sym">+</span>
+        </button>
+        <div class="faq-body">
+          আপনার সাইটে ক্যামেরা সংযোগ বিচ্ছিন্ন হওয়ামাত্র সেন্ট্রাল সার্ভারে "Device Offline Alert" সক্রিয় হয়। ৫ মিনিটের মধ্যে ব্যাকআপ না এলে আমাদের টিম সরাসরি ক্লায়েন্টকে ফোন করে সতর্ক করে—যাতে বোঝা যায় এটি সাধারণ লোডশেডিং নাকি ইচ্ছাকৃত লাইন কাটা। আমরা সিসিটিভি রাউটারের জন্য একটি সাধারণ অনলাইন ইউপিএস ও 4G সিম ব্যাকআপ রাখার পরামর্শ দিই।
+        </div>
+      </div>
+      
+      <div class="clean-faq-item">
+        <button class="faq-btn">
+          <span>২. আপনাদের অপারেটররা কি আমার পরিবারের ব্যক্তিগত ক্যামেরার ফুটেজ দেখতে পারবে?</span>
+          <span class="faq-sym">+</span>
+        </button>
+        <div class="faq-body">
+          একদমই না। আমরা কখনোই বেডরুম বা প্রাইভেট ইনডোর জোনের ক্যামেরায় অ্যাক্সেস নিই না। আমাদের চুক্তি শুধুমাত্র নির্ধারিত সিকিউরিটি ক্যামেরা (গেট, বাউন্ডারি, গুদাম, ক্যাশ কাউন্টার) কেন্দ্রিক। তদুপরি দিনের বেলা ক্যামেরা স্বয়ংক্রিয়ভাবে লক থাকে; নির্ধারিত সময়ের বাইরে দেখার কোনো প্রযুক্তিগত ক্ষমতা থাকে না।
+        </div>
+      </div>
+      
+      <div class="clean-faq-item">
+        <button class="faq-btn">
+          <span>৩. কোনো অপারেটর কি ফুটেজ ডাউনলোড বা ফাঁস করতে পারে?</span>
+          <span class="faq-sym">+</span>
+        </button>
+        <div class="faq-body">
+          প্রযুক্তিগত ও আইনি উভয় দিক থেকেই এটি অসম্ভব। অপারেটরদের পিসিতে ইউএসবি পোর্ট, স্ক্রিনশট ও ভিডিও এক্সপোর্ট সম্পূর্ণ ব্লক করা। প্রতিটি অপারেটর স্ক্রিনে কী দেখছে তা সেন্ট্রাল ম্যানেজমেন্ট থেকে ২৪/৭ ভিডিও রেকর্ড হয়। এছাড়াও প্রতিটি কর্মীর পুলিশ ভেরিফিকেশন ও জামিনদারসহ আইনত ফৌজদারি দায়বদ্ধতার এনডিএ (NDA) রয়েছে।
+        </div>
+      </div>
+      
+      <div class="clean-faq-item">
+        <button class="faq-btn">
+          <span>৪. কোনো বিপদ দেখলে আপনারা কি সরাসরি পুলিশ ডাকবেন?</span>
+          <span class="faq-sym">+</span>
+        </button>
+        <div class="faq-body">
+          হ্যাঁ, যদি চুক্তির সময় ক্লায়েন্ট লিখিত অনুমতি প্রদান করেন। স্ট্যান্ডার্ড প্রোটোকলে অপারেটর প্রথমে সাইটে লাইভ অডিও সতর্কবার্তা দেন, সাথে সাথে ক্লায়েন্টকে ফোন করেন এবং অনুমতি থাকলে জরুরিভাবে নিকটস্থ থানা বা জরুরি সেবা ৯৯৯-এ সঠিক লোকেশন সহ খবর দেন।
+        </div>
+      </div>
+      
+      <div class="clean-faq-item">
+        <button class="faq-btn">
+          <span>৫. সার্ভিস নেওয়ার আগে কি টেস্ট বা ট্রায়াল দেওয়া যাবে?</span>
+          <span class="faq-sym">+</span>
+        </button>
+        <div class="faq-body">
+          অবশ্যই! যোগ্যতাসম্পন্ন প্রতিষ্ঠান ও বাড়ির জন্য আমরা সম্পূর্ণ ঝুঁকিমুক্ত ৭ দিনের নো-অব্লিগেশন ট্রায়াল অফার করি। আমাদের সার্ভিসের গতি, অ্যালার্ট ব্যবস্থা এবং রিপোর্টিং দেখে শতভাগ সন্তুষ্ট হলেই কেবল চুক্তি হবে।
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Free Site Audit Form & Direct Contact -->
+<section class="content-section" id="audit">
+  <div class="container">
+    <div class="audit-layout">
+      <div class="audit-info">
+        <span class="section-kicker">PROTECT YOUR ASSETS TONIGHT</span>
+        <h2>আজ রাতেই আপনার জায়গাটা<br><span class="text-gradient">কার পাহারায় রেখে যাবেন?</span></h2>
+        <p>চুরির ঝুঁকি নিয়ে আর একটি রাতও আতঙ্কে কাটাবেন না। আজই আপনার তথ্য দিন—আমাদের সিকিউরিটি এক্সপার্ট আপনার বিদ্যমান সিসিটিভি অডিট করে বিনামূল্যে একটি কাস্টমাইজড সুরক্ষা প্ল্যান প্রস্তুত করে দেবেন।</p>
+        
+        <div class="audit-perks">
+          <div class="perk-item">
+            <span class="perk-check">✓</span>
+            <div>
+              <strong>বিনামূল্যে সাইট সিকিউরিটি অডিট</strong>
+              <small>ক্যামেরা পজিশন, ব্লাইন্ড স্পট ও লাইটিং অ্যাসেসমেন্ট</small>
+            </div>
+          </div>
+          <div class="perk-item">
+            <span class="perk-check">✓</span>
+            <div>
+              <strong>৭ দিনের নো-অব্লিগেশন ট্রায়াল</strong>
+              <small>কোনো আগাম পেমেন্ট ছাড়াই সার্ভিসের মান যাচাই</small>
+            </div>
+          </div>
+          <div class="perk-item">
+            <span class="perk-check">✓</span>
+            <div>
+              <strong>জিরো হার্ডওয়্যার খরচ</strong>
+              <small>বর্তমান ক্যামেরা সেটআপেই শতভাগ চালু</small>
+            </div>
+          </div>
+        </div>
+        
+        <div class="office-box">
+          <h4>কর্পোরেট হেডকোয়ার্টার</h4>
+          <p>বাড়ি ৪২, রোড ১১, ব্লক ডি, বনানী, ঢাকা-১২১৩, বাংলাদেশ</p>
+          <p><strong>হটলাইন:</strong> <a href="tel:+8801894822822">+৮৮০ ১৮৯৪-৮২২৮২২</a> | <strong>ইমেইল:</strong> operations@nightwatch.com.bd</p>
+          <small>🛡️ ট্রেড লাইসেন্স নং: TRAD/DNCC/042189/2023 | সিকিউরিটি অপারেশন লাইসেন্সকৃত</small>
+        </div>
+      </div>
+      
+      <div class="audit-form-wrap">
+        <form id="leadForm" class="audit-form">
+          <div class="form-head">
+            <h3>ফ্রি সাইট অডিট ও কোটেশন রিকোয়েস্ট</h3>
+            <p>তথ্য পূরণ করুন, আমাদের প্রতিনিধি ১ ঘণ্টার মধ্যে যোগাযোগ করবেন</p>
+          </div>
+          
+          <div class="input-field">
+            <label for="clientName">আপনার নাম / প্রতিষ্ঠানের নাম *</label>
+            <input type="text" id="clientName" name="name" required placeholder="উদাঃ ইঞ্জিনিয়ার সাজ্জাদ / আর.আই লজিস্টিকস">
+          </div>
+          
+          <div class="input-row">
+            <div class="input-field">
+              <label for="clientPhone">ফোন নম্বর *</label>
+              <input type="tel" id="clientPhone" name="phone" required placeholder="০১XXXXXXXXX">
+            </div>
+            <div class="input-field">
+              <label for="clientLocation">প্রতিষ্ঠানের এরিয়া *</label>
+              <input type="text" id="clientLocation" name="location" required placeholder="উদাঃ টঙ্গী / বনানী, ঢাকা">
+            </div>
+          </div>
+          
+          <div class="input-row">
+            <div class="input-field">
+              <label for="clientType">প্রতিষ্ঠানের ধরন *</label>
+              <select id="clientType" name="type">
+                <option value="গুদাম / ওয়্যারহাউস">গুদাম / ওয়্যারহাউস</option>
+                <option value="শিল্পপ্রতিষ্ঠান / কারখানা">শিল্পপ্রতিষ্ঠান / কারখানা</option>
+                <option value="কর্পোরেট অফিস">কর্পোরেট অফিস</option>
+                <option value="দোকান / শোরুম / জুয়েলার্স">দোকান / শোরুম / জুয়েলার্স</option>
+                <option value="আবাসিক বাড়ি / ভিলা">আবাসিক বাড়ি / ভিলা</option>
+                <option value="অন্যান্য">অন্যান্য প্রতিষ্ঠান</option>
+              </select>
+            </div>
+            <div class="input-field">
+              <label for="clientCamCount">ক্যামেরা সংখ্যা</label>
+              <input type="number" id="clientCamCount" name="cameras" min="1" max="100" value="8">
+            </div>
+          </div>
+          
+          <div class="input-field">
+            <label for="clientRequirement">বিশেষ কোনো চাহিদা বা প্রশ্ন</label>
+            <textarea id="clientRequirement" name="message" rows="2" placeholder="কয়টা থেকে কয়টা পর্যন্ত মনিটরিং চান বা বিশেষ কোনো নির্দেশনা..."></textarea>
+          </div>
+          
+          <button type="submit" class="cta-btn primary-btn full-btn submit-btn">
+            <span>ফ্রি অডিট ও কোটেশন রিকোয়েস্ট পাঠান</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+          
+          <div class="form-shield-note">
+            🔒 আপনার তথ্য সম্পূর্ণ সুরক্ষিত। কোনো তৃতীয় পক্ষের কাছে তথ্য প্রকাশ করা হয় না।
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- Minimal Footer -->
+<footer class="site-footer">
+  <div class="container footer-layout">
+    <div class="footer-brand-block">
+      <a class="brand" href="#top">
+        <img src="logo.png" alt="NIGHTWATCH" class="brand-emblem">
+        <div class="brand-info">
+          <span class="brand-title">NIGHTWATCH</span>
+          <span class="brand-sub">LIVE SURVEILLANCE SOC</span>
+        </div>
+      </a>
+      <p class="footer-note">
+        উন্নত কৃত্রিম বুদ্ধিমত্তা ও সেন্ট্রাল কমান্ড সেন্টারের প্রশিক্ষিত নিরাপত্তা অপারেটরের মাধ্যমে দূরবর্তী সিসিটিভি নজরদারি ও তাৎক্ষণিক অপরাধ প্রতিরোধ।
+      </p>
+    </div>
+    
+    <div class="footer-links-block">
+      <h4>জরুরি লিংক</h4>
+      <ul>
+        <li><a href="#about">কেন NightWatch</a></li>
+        <li><a href="#how">রেসপন্স প্রটোকল</a></li>
+        <li><a href="#comparison">নিরাপত্তা তুলনা</a></li>
+        <li><a href="#privacy">গোপনীয়তা ও ডেটা</a></li>
+        <li><a href="#pricing">প্যাকেজ ও খরচ</a></li>
+      </ul>
+    </div>
+    
+    <div class="footer-contact-block">
+      <h4>সরাসরি যোগাযোগ</h4>
+      <p>হটলাইন: <a href="tel:+8801894822822">+৮৮০ ১৮৯৪-৮২২৮২২</a></p>
+      <p>ইমেইল: operations@nightwatch.com.bd</p>
+      <p>বাড়ি ৪২, রোড ১১, বনানী, ঢাকা-১২১৩</p>
+    </div>
+  </div>
+  
+  <div class="container footer-bottom-bar">
+    <span>© <span id="currentYear"></span> NIGHTWATCH Bangladesh. All rights reserved.</span>
+    <span>Govt. Reg. Trade License Compliant • 24/7 Redundant SOC</span>
+  </div>
+</footer>
+
+<!-- Luxury Floating WhatsApp Action -->
+<a href="https://wa.me/8801894822822?text=Hello%20NightWatch,%20I%20am%20interested%20in%20your%20monitoring%20service" target="_blank" class="floating-whatsapp" aria-label="WhatsApp সহায়তা">
+  <div class="wa-icon-bubble">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.699c.971.53 1.871.815 2.796.815 3.183 0 5.768-2.586 5.768-5.766 0-3.18-2.585-5.767-5.768-5.767zm7.525 5.767c0 4.148-3.376 7.525-7.525 7.525-.97 0-2.315-.316-3.328-.847l-4.703 1.234 1.258-4.597c-.636-1.104-.982-2.127-.982-3.315 0-4.149 3.377-7.525 7.525-7.525s7.755 3.376 7.755 7.525z"/>
+    </svg>
+    <span class="wa-live-beacon"></span>
+  </div>
+  <div class="wa-label-col">
+    <span class="wa-status-kicker">২৪/৭ লাইভ সাপোর্ট</span>
+    <span class="wa-action-title">হোয়াটসঅ্যাপে কথা বলুন</span>
+  </div>
+  <div class="wa-action-arrow">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+  </div>
+</a>
+
+<!-- Success Toast -->
+<div class="clean-toast" id="cleanToast">
+  <div class="toast-check">✓</div>
+  <div class="toast-msg">
+    <strong>ধন্যবাদ! আপনার রিকোয়েস্ট গ্রহণ করা হয়েছে।</strong>
+    <span>আমাদের সিকিউরিটি কনসালট্যান্ট অতি দ্রুত আপনার সাথে যোগাযোগ করবেন।</span>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
